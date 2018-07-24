@@ -1,4 +1,4 @@
-# wifiConBot_run.py:
+# wifiConBot_run.py
 
 ## Description:
 wifiConBot_run.py serves as the primary run script
