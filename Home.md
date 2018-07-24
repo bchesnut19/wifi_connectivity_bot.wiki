@@ -34,7 +34,7 @@ Script will run every minute in correct directory.
 ### Bash:
 [config_reader](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/config_reader)
 
-kernel_network_config
+[kernel_network_config](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/kernel_network_config)
 
 calculate_minutes
 
