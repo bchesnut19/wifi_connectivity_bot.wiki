@@ -6,8 +6,8 @@ for the wifi connectivity bot. This script is where
 the handling of the status of the network interfaces
 occurs.
 
-## Imported libraries: socket, fcntl, struct,
-os, subprocess, and from time->localtime and srtftime.
+## Imported libraries: 
+socket, fcntl, struct, os, subprocess, and from time->localtime and srtftime.
 
 ## Global Variables:
 Global variables defined include the file paths for 
