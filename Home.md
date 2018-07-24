@@ -1,1 +1,45 @@
-Welcome to the wifi_connectivity_bot wiki!
+# Information of Interest:
+
+## Requirements:
+* Linux System with Wifi and Ethernet Interfaces
+* Python
+* twitter-api library for python
+
+## Initial Setup:
+#### Setup Requirements:
+Within Linux, the default settings do not support
+multiple internet connections simultaneously. So in
+order for the script to run, kernel variables need to
+be changed, which can be done through the use of the
+"initial-setup/kernel_network_config" shell script.
+This script only needs to be run once, and then it
+will trigger a system reboot, applying var changes.
+	 Setting up of Twitter API keys and Twitter
+target, along with wifi and ethernet name values is
+set within config/config_file.txt
+
+### To begin using bot:
+Enter crontab using "crontab -e" as root. Enter the
+following line:
+
+`*/1 * * * * cd /SCRIPT/DIR/ && ./wifiConnBot_run.py`
+
+Script will run every minute in correct directory.
+
+## Code Logic:
+### Python:
+wifiConBot_run.py
+
+tweet_script.py
+#### Bash:
+calulate_minutes
+
+clear_logs
+
+interface_csv_status
+
+return_last_date
+
+config_reader
+
+kernel_network_config
