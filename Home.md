@@ -30,7 +30,7 @@ Script will run every minute in correct directory.
 ### Python:
 [wifiConBot_run.py](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/wifiConBot_run.py)
 
-tweet_script.py
+[tweet_script.py](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/twitter_script.py)
 ### Bash:
 calulate_minutes
 
