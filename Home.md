@@ -6,7 +6,7 @@
 * twitter-api library for python
 
 ## Initial Setup:
-#### Setup Requirements:
+### Setup Requirements:
 Within Linux, the default settings do not support
 multiple internet connections simultaneously. So in
 order for the script to run, kernel variables need to
