@@ -1,4 +1,3 @@
-# twitter_script.py
 ## Description:
 Used for the actual tweeting functionality. Accepts a string that will be tweeted as an argument.
 
