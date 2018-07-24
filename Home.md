@@ -40,6 +40,6 @@ Script will run every minute in correct directory.
 
 [clear_logs](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/clear_logs)
 
-interface_csv_status
+[interface_csv_status](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/interface_csv_status)
 
 return_last_date
