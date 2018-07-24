@@ -3,10 +3,12 @@ Bash script used for checking the interface status last recorded in csv files, a
 
 ## File Dependencies:
 record-keeping/up_down_eth.csv
+
 record-keeping/up_down_wifi.csv
 
 ## Input Arguments:
 $1= connectedBool, can be 0 or 1, 0 indicating connected, 1 indicating no connection
+
 $2= ethernetBool, can be 0 or 1, 0 indicating ethernet, 1 indicating wifi
 
 ## Logical Flow:
