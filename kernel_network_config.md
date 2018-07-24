@@ -1,4 +1,4 @@
-# Description:
+## Description:
 Bash script used for setting required kernel variables that script needs to run.
 
 ## Logical Flow:
