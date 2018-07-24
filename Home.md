@@ -38,7 +38,7 @@ Script will run every minute in correct directory.
 
 [calculate_minutes](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/calculate_minutes)
 
-clear_logs
+[clear_logs](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/clear_logs)
 
 interface_csv_status
 
