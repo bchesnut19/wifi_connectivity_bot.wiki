@@ -31,7 +31,7 @@ Script will run every minute in correct directory.
 wifiConBot_run.py
 
 tweet_script.py
-#### Bash:
+### Bash:
 calulate_minutes
 
 clear_logs
