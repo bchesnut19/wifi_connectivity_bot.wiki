@@ -42,4 +42,4 @@ Script will run every minute in correct directory.
 
 [interface_csv_status](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/interface_csv_status)
 
-return_last_date
+[return_last_date](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/return_last_date)
