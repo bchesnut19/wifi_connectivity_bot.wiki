@@ -26,8 +26,7 @@ as of the last run of the main script. If this func
 returns true, the wifi interface is restarted in
 order to attempt to restablish connectivity.
 
-	Next, the script calls the function
-"check_connectivity_status(etherBool,connectedBool)".
+	Next, the script calls the function "check_connectivity_status(etherBool,connectedBool)".
 Within this function, it attempts to connect to
 assorted websites in order to establish if the network interfaces are up or down. This is done through 
 the use of "check_site_helper(hardware,site)". Upon
