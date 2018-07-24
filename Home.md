@@ -36,7 +36,7 @@ Script will run every minute in correct directory.
 
 [kernel_network_config](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/kernel_network_config)
 
-calculate_minutes
+[calculate_minutes](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/calculate_minutes)
 
 clear_logs
 
