@@ -1,4 +1,4 @@
-# Description:
+## Description:
 Bash script used for reading in the variables from "config/config_file.txt"
 
 ## File Dependencies:
