@@ -32,14 +32,14 @@ Script will run every minute in correct directory.
 
 [tweet_script.py](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/twitter_script.py)
 ### Bash:
-calulate_minutes
+[config_reader](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/config_reader)
+
+kernel_network_config
+
+calculate_minutes
 
 clear_logs
 
 interface_csv_status
 
 return_last_date
-
-config_reader
-
-kernel_network_config
