@@ -28,7 +28,7 @@ Script will run every minute in correct directory.
 
 ## Code Logic:
 ### Python:
-wifiConBot_run.py
+[wifiConBot_run.py](https://github.com/bchesnut19/wifi_connectivity_bot/wiki/wifiConBot_run.py)
 
 tweet_script.py
 ### Bash:
