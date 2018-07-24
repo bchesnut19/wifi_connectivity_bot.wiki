@@ -1,4 +1,4 @@
-# Description:
+## Description:
 Bash script used for calculating amount of time passed in minutes since Wifi originally went down.
 
 ## File Dependencies:
